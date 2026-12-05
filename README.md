@@ -1,4 +1,4 @@
-<<div align="center">
+<div align="center">
   <img src="./Neon%20AI%20Developer%20Workspace%20Banner.png"
        width="100%"
        alt="Rudra AI Developer Banner">
