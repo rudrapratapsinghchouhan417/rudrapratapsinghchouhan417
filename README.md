@@ -1,9 +1,7 @@
-<div align="center">
-  <img
-    src="https://raw.githubusercontent.com/rudrapratapsinghchouhan417/Asset/main/Neon%20AI%20Developer%20Workspace%20Banner.png"
-    width="100%"
-    alt="Rudra AI Developer Banner"
-  />
+<<div align="center">
+  <img src="./Neon%20AI%20Developer%20Workspace%20Banner.png"
+       width="100%"
+       alt="Rudra AI Developer Banner">
 </div>
 
 # Hey there! I'm Rudra 👋
